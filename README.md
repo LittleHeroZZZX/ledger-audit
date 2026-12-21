@@ -81,7 +81,7 @@ flowchart TD
 - Python 3.9+（推荐 [`uv`](https://docs.astral.sh/uv/)）
 
 ```bash
-git clone <你的仓库地址> ledger-audit
+git clone https://github.com/LittleHeroZZZX/ledger-audit.git
 cd ledger-audit
 
 uv venv .venv
