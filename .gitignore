@@ -1,0 +1,27 @@
+# Personal local configuration (never commit real asset IDs or card tails!)
+config/accounts.json
+config/*.local.json
+
+# Credentials, local binaries & caches
+bin/
+.qianji-cli/
+
+# Runtime state, raw inbox exports, browser profiles, and generated reports
+state/
+inbox/
+data/
+reports/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Python / OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

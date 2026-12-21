@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledger-audit"
+version = "1.0.0"
+description = "Local-first deterministic reconciliation suite for Qianji + China Merchants Bank Mail + Alipay + WeChat Pay, built for AI-assisted anomaly investigation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+web = ["playwright>=1.45"]
+
+[project.scripts]
+ledger-audit = "ledger_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ledger_audit*"]

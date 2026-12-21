@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "qianji": {
+    "source": "cli",
+    "db_path": "~/Library/Containers/com.mutangtech.qianji.fltios/Data/Documents/qianjiapp.db",
+    "cli_path": ".venv/bin/qianji"
+  },
+  "adapters": {
+    "qianji": {
+      "enabled": true,
+      "cadence": "daily",
+      "max_stale_days": 2
+    },
+    "cmb_mail": {
+      "enabled": true,
+      "cadence": "daily",
+      "max_stale_days": 2,
+      "mail_root": "~/Library/Mail/V10",
+      "auto_fetch_mail": true,
+      "fetch_wait_seconds": 5
+    },
+    "alipay": {
+      "enabled": false,
+      "cadence": "weekly",
+      "max_stale_days": 8,
+      "inbox_dir": "inbox/alipay"
+    },
+    "wechat": {
+      "enabled": false,
+      "cadence": "weekly",
+      "max_stale_days": 8,
+      "inbox_dir": "inbox/wechat"
+    }
+  },
+  "accounts": [
+    {
+      "id": "cmb_credit_1234",
+      "label": "招行信用卡 (尾号1234)",
+      "adapter": "cmb_mail",
+      "external_account_key": "credit_1234",
+      "is_credit": true,
+      "qianji_asset_id": "<你的钱迹信用卡asset_id>",
+      "qianji_asset_name": "招商银行信用卡",
+      "billing_day": 15,
+      "enabled": true
+    },
+    {
+      "id": "cmb_debit_5678",
+      "label": "招行储蓄卡 (尾号5678)",
+      "adapter": "cmb_mail",
+      "external_account_key": "debit_5678",
+      "is_credit": false,
+      "qianji_asset_id": "<你的钱迹招行储蓄卡asset_id>",
+      "qianji_asset_name": "招商银行储蓄卡",
+      "enabled": true
+    },
+    {
+      "id": "alipay_yeb",
+      "label": "支付宝 / 余额宝",
+      "adapter": "alipay",
+      "external_account_key": "alipay_yeb",
+      "is_credit": false,
+      "qianji_asset_id": "<你的钱迹余额宝asset_id>",
+      "qianji_asset_name": "余额宝",
+      "enabled": false
+    },
+    {
+      "id": "wechat_wallet",
+      "label": "微信钱包",
+      "adapter": "wechat",
+      "external_account_key": "wechat_wallet",
+      "is_credit": false,
+      "qianji_asset_id": "<你的钱迹微信钱包asset_id>",
+      "qianji_asset_name": "微信钱包",
+      "enabled": false
+    }
+  ]
+}

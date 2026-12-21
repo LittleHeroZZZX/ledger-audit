@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date_window_days": 3,
+  "amount_tolerance": "0.01",
+  "amount_mismatch_max_diff": "5.00",
+  "amount_mismatch_max_ratio": "0.15",
+  "self_refund_window_days": 14,
+  "default_lookback_days": 60,
+  "ignore_rules": [
+    {
+      "id": "ignore_tiny_refunds",
+      "description": "忽略 <= 0.10 元的平台零头退款/红包退回（如美团/饿了么几分钱退回）",
+      "enabled": true,
+      "kinds": ["refund"],
+      "max_amount": "0.10"
+    },
+    {
+      "id": "ignore_qianji_balance_adjust",
+      "description": "忽略钱迹主动手动平账记录（分类或备注包含“平账”）",
+      "enabled": true,
+      "side": "qianji_only",
+      "keyword_any": ["平账"]
+    }
+  ]
+}
